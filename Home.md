@@ -37,7 +37,7 @@ _Likes/Dislikes/Suggestions/Comments:_
 
 _What did you learn?_
 - I learned that the tree maze was a lot less intuitive than I previously thought. 
-- The bouncing animals weren't helping to make the game feel cozy, it was negatively impacting that feeling.
+- The bouncing animals wasn't helping make the game feel cozy, it was mostly negatively impacting that feeling.
 - Despite the feelings of disorientation from the animals, people still felt warm and comfy overall.
 
 _If you were to continue working on the prototype, what changes would you make?_
